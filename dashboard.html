@@ -15,7 +15,7 @@
     <script src="assets/js/tailwind-config.js"></script>
     <link rel="stylesheet" href="assets/css/styles.css">
     
-    <!-- Simple Chart.js for Dashboard visually appealing graphs -->
+    <!-- Chart.js for Dashboard Visually Appealing Graphs -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body class="font-inter bg-slate-50 text-slate-900 dark:bg-[#0b1120] dark:text-slate-100 transition-colors duration-300 antialiased h-screen flex overflow-hidden">
@@ -24,8 +24,8 @@
     <div id="sidebar-overlay" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-40 hidden lg:hidden transition-opacity duration-300"></div>
 
     <!-- Sidebar Navigation -->
-    <aside id="dashboard-sidebar" class="fixed inset-y-0 left-0 w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col h-full flex-shrink-0 sidebar-transition z-50 transform -translate-x-full lg:translate-x-0 lg:static transition-transform duration-300 ease-in-out">
-        <div class="p-6 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+    <aside id="dashboard-sidebar" class="fixed inset-y-0 left-0 w-64 bg-white dark:bg-slate-900 border-r rtl:border-l rtl:border-r-0 border-slate-200 dark:border-slate-800 flex flex-col h-full flex-shrink-0 sidebar-transition z-50 transform -translate-x-full lg:translate-x-0 lg:static transition-transform duration-300 ease-in-out">
+        <div class="h-16 px-6 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
             <a href="index.html" class="flex items-center gap-2">
                 <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-sora font-bold text-sm shadow-md">UX</div>
                 <span class="font-sora font-bold text-lg text-slate-900 dark:text-white">UserTest<span class="text-primary">Pro</span></span>
@@ -34,43 +34,39 @@
         
         <div class="flex-1 overflow-y-auto py-4 px-3 space-y-1 scrollbar-hide">
             <p class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2 mt-2">Main</p>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 bg-primary/10 text-primary dark:text-secondary rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-overview" class="sidebar-link flex items-center gap-3 px-3 py-2.5 bg-primary/10 text-primary dark:text-secondary rounded-lg font-medium transition-colors">
                 <i data-lucide="layout-dashboard" class="w-5 h-5"></i> Dashboard Overview
             </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-upload" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="upload-cloud" class="w-5 h-5"></i> Upload Prototype
             </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-sessions" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="calendar" class="w-5 h-5"></i> Testing Sessions
             </a>
             
             <p class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2 mt-6">Insights</p>
-            <a href="#" class="flex items-center justify-between px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-recordings" class="sidebar-link flex items-center justify-between px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <div class="flex items-center gap-3"><i data-lucide="video" class="w-5 h-5"></i> Recordings</div>
                 <span class="bg-indigo-100 text-indigo-600 dark:bg-indigo-900/30 dark:text-indigo-400 text-xs px-2 py-0.5 rounded-full">New</span>
             </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-reels" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="film" class="w-5 h-5"></i> Highlight Reels
             </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-insights" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="pie-chart" class="w-5 h-5"></i> Usability Insights
             </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-persona" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="users" class="w-5 h-5"></i> Persona Recruitment
             </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-reports" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="file-text" class="w-5 h-5"></i> Reports
             </a>
 
             <p class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2 mt-6">Settings</p>
-            <a href="#" class="flex items-center justify-between px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
-                <div class="flex items-center gap-3"><i data-lucide="message-square" class="w-5 h-5"></i> Messages</div>
-                <span class="bg-red-100 text-red-600 dark:bg-red-900/30 dark:text-red-400 text-xs px-2 py-0.5 rounded-full">2</span>
-            </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-billing" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="credit-card" class="w-5 h-5"></i> Billing
             </a>
-            <a href="#" class="flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
+            <a href="javascript:void(0)" data-target="section-settings" class="sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors">
                 <i data-lucide="settings" class="w-5 h-5"></i> Settings
             </a>
         </div>
@@ -91,18 +87,21 @@
                 <button id="sidebar-toggle" class="lg:hidden text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors">
                     <i data-lucide="menu" class="w-6 h-6"></i>
                 </button>
-                <h1 class="text-xl font-sora font-semibold text-slate-900 dark:text-white hidden sm:block">Dashboard Overview</h1>
+                <h1 id="dashboard-title" class="text-xl font-sora font-semibold text-slate-900 dark:text-white sm:block">Dashboard Overview</h1>
             </div>
-            <div class="flex items-center gap-4">
-                <button id="theme-toggle" class="p-2 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-secondary rounded-full bg-slate-100 dark:bg-slate-800">
+            <div class="flex items-center gap-3 sm:gap-4">
+                <button id="theme-toggle" class="p-2 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-secondary rounded-full bg-slate-100 dark:bg-slate-800" title="Toggle Theme">
                     <i data-lucide="moon" class="w-5 h-5 dark:hidden"></i>
                     <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
                 </button>
-                <button class="relative p-2 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-secondary rounded-full bg-slate-100 dark:bg-slate-800">
+                <button id="rtl-toggle" class="h-9 px-3 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-secondary rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold transition-all" title="Toggle RTL">
+                    RTL
+                </button>
+                <button class="relative p-2 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-secondary rounded-full bg-slate-100 dark:bg-slate-800" title="Notifications">
                     <i data-lucide="bell" class="w-5 h-5"></i>
                     <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full border border-white dark:border-slate-900"></span>
                 </button>
-                <div class="flex items-center gap-3 border-l border-slate-200 dark:border-slate-700 pl-4">
+                <div class="flex items-center gap-3 border-l rtl:border-r rtl:border-l-0 border-slate-200 dark:border-slate-700 pl-4 rtl:pr-4 rtl:pl-0">
                     <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="User" class="w-8 h-8 rounded-full border border-slate-200 dark:border-slate-700 cursor-pointer">
                 </div>
             </div>
@@ -110,177 +109,1106 @@
 
         <!-- Dashboard Content -->
         <main class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8">
-            <div class="max-w-7xl mx-auto space-y-6">
+            <div class="max-w-7xl mx-auto">
                 
-                <!-- Welcome Banner -->
-                <div class="bg-gradient-to-r from-primary to-indigo-600 rounded-2xl p-6 text-white shadow-lg flex justify-between items-center relative overflow-hidden">
-                    <div class="absolute right-0 top-0 w-64 h-64 bg-white/10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
-                    <div class="relative z-10">
-                        <h2 class="text-2xl font-sora font-bold mb-1">Welcome back, Alex</h2>
-                        <p class="text-indigo-100">You have 2 testing sessions scheduled for today.</p>
+                <!-- SECTION 1: OVERVIEW -->
+                <div id="section-overview" class="dashboard-section space-y-6">
+                    <!-- Welcome Banner -->
+                    <div class="bg-gradient-to-r from-primary to-indigo-600 rounded-2xl p-6 text-white shadow-lg flex justify-between items-center relative overflow-hidden">
+                        <div class="absolute right-0 top-0 w-64 h-64 bg-white/10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+                        <div class="relative z-10">
+                            <h2 class="text-2xl font-sora font-bold mb-1">Welcome back, Alex</h2>
+                            <p class="text-indigo-100">You have 2 testing sessions scheduled for today.</p>
+                        </div>
+                        <button onclick="switchTab('section-upload')" class="hidden sm:flex items-center gap-2 bg-white text-primary px-4 py-2 rounded-lg font-medium hover:bg-slate-50 transition-colors shadow-sm relative z-10">
+                            <i data-lucide="plus" class="w-4 h-4"></i> New Project
+                        </button>
                     </div>
-                    <button class="hidden sm:flex items-center gap-2 bg-white text-primary px-4 py-2 rounded-lg font-medium hover:bg-slate-50 transition-colors shadow-sm relative z-10">
-                        <i data-lucide="plus" class="w-4 h-4"></i> New Project
-                    </button>
+
+                    <!-- Metrics Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 flex items-center justify-center">
+                                <i data-lucide="activity" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Active Tests</p>
+                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">4</h3>
+                            </div>
+                        </div>
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 flex items-center justify-center">
+                                <i data-lucide="check-circle" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Completed Sessions</p>
+                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">28</h3>
+                            </div>
+                        </div>
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400 flex items-center justify-center">
+                                <i data-lucide="users" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Participants</p>
+                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">42</h3>
+                            </div>
+                        </div>
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400 flex items-center justify-center">
+                                <i data-lucide="star" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Avg UX Score</p>
+                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">86/100</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layout: Charts & Highlights -->
+                    <div class="grid lg:grid-cols-3 gap-6">
+                        <!-- Chart success chart -->
+                        <div class="lg:col-span-2 space-y-6">
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                                <div class="flex justify-between items-center mb-6">
+                                    <h3 class="font-sora font-bold text-slate-900 dark:text-white">Task Success Rate (Latest Sprint)</h3>
+                                    <select class="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm rounded-lg px-3 py-1 outline-none">
+                                        <option>Checkout Flow</option>
+                                        <option>Onboarding</option>
+                                    </select>
+                                </div>
+                                <div class="h-64 w-full">
+                                    <canvas id="successChart"></canvas>
+                                </div>
+                            </div>
+
+                            <!-- Recent Recordings in Overview -->
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                                <div class="flex justify-between items-center mb-6">
+                                    <h3 class="font-sora font-bold text-slate-900 dark:text-white">Recent Recordings</h3>
+                                    <a href="javascript:void(0)" onclick="switchTab('section-recordings')" class="text-primary text-sm font-medium hover:underline">View All</a>
+                                </div>
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div onclick="openRecordingModal('Sarah M.', 'Enterprise Admin', '45:20', 'https://images.unsplash.com/photo-1573164713988-8665fc963095?w=600&q=80')" class="relative rounded-xl overflow-hidden group cursor-pointer border border-slate-200 dark:border-slate-700">
+                                        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=400&q=80" alt="Video" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-500">
+                                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                                            <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur flex items-center justify-center group-hover:bg-primary transition-colors">
+                                                <i data-lucide="play" class="w-5 h-5 text-white ml-1"></i>
+                                            </div>
+                                        </div>
+                                        <div class="absolute bottom-2 left-2 right-2 flex justify-between items-end">
+                                            <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">P1 - Sarah M.</span>
+                                            <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">45:20</span>
+                                        </div>
+                                    </div>
+                                    <div onclick="openRecordingModal('David K.', 'B2B Persona', '52:10', 'https://images.unsplash.com/photo-1573167243872-43c6433b9d40?w=600&q=80')" class="relative rounded-xl overflow-hidden group cursor-pointer border border-slate-200 dark:border-slate-700">
+                                        <img src="https://images.unsplash.com/photo-1573167243872-43c6433b9d40?w=400&q=80" alt="Video" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-500">
+                                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                                            <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur flex items-center justify-center group-hover:bg-primary transition-colors">
+                                                <i data-lucide="play" class="w-5 h-5 text-white ml-1"></i>
+                                            </div>
+                                        </div>
+                                        <div class="absolute bottom-2 left-2 right-2 flex justify-between items-end">
+                                            <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">P2 - David K.</span>
+                                            <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">52:10</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sidebar content: Activity Feed & Benchmarks -->
+                        <div class="space-y-6">
+                            <!-- Upcoming Sessions -->
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                                <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Upcoming Sessions</h3>
+                                <div class="space-y-4">
+                                    <div class="flex items-start gap-4">
+                                        <div class="w-10 h-10 rounded-lg bg-indigo-55 dark:bg-indigo-900/20 border border-indigo-100 dark:border-indigo-800 flex flex-col items-center justify-center flex-shrink-0">
+                                            <span class="text-[10px] font-bold text-indigo-600 dark:text-indigo-400">OCT</span>
+                                            <span class="text-sm font-bold text-indigo-600 dark:text-indigo-400 leading-none">14</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-sm font-semibold text-slate-900 dark:text-white">B2B Admin Persona</h4>
+                                            <p class="text-xs text-slate-500 mb-1">10:00 AM - 11:00 AM PST</p>
+                                            <a href="#" class="inline-block px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px] font-medium">Join Zoom</a>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-100 dark:border-indigo-800 flex flex-col items-center justify-center flex-shrink-0">
+                                            <span class="text-[10px] font-bold text-indigo-600 dark:text-indigo-400">OCT</span>
+                                            <span class="text-sm font-bold text-indigo-600 dark:text-indigo-400 leading-none">14</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-sm font-semibold text-slate-900 dark:text-white">Manager Persona</h4>
+                                            <p class="text-xs text-slate-500 mb-1">1:00 PM - 2:00 PM PST</p>
+                                            <a href="#" class="inline-block px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px] font-medium">Join Zoom</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button onclick="switchTab('section-sessions')" class="w-full mt-4 py-2 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">View Calendar</button>
+                            </div>
+
+                            <!-- Recent Activity Feed -->
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                                <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Recent Activity</h3>
+                                <div class="flow-root">
+                                    <ul class="-mb-8">
+                                        <li class="relative pb-6">
+                                            <span class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-slate-200 dark:bg-slate-700" aria-hidden="true"></span>
+                                            <div class="relative flex space-x-3">
+                                                <div>
+                                                    <span class="h-8 w-8 rounded-full bg-green-500 flex items-center justify-center ring-8 ring-white dark:ring-slate-800 text-white">
+                                                        <i data-lucide="check" class="w-4 h-4"></i>
+                                                    </span>
+                                                </div>
+                                                <div class="flex-1 min-w-0 pt-1.5 flex justify-between space-x-4">
+                                                    <div>
+                                                        <p class="text-xs text-slate-600 dark:text-slate-300">P6 (Admin) completed test</p>
+                                                    </div>
+                                                    <div class="text-right text-[10px] whitespace-nowrap text-slate-400">2h ago</div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="relative pb-6">
+                                            <span class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-slate-200 dark:bg-slate-700" aria-hidden="true"></span>
+                                            <div class="relative flex space-x-3">
+                                                <div>
+                                                    <span class="h-8 w-8 rounded-full bg-blue-500 flex items-center justify-center ring-8 ring-white dark:ring-slate-800 text-white">
+                                                        <i data-lucide="video" class="w-4 h-4"></i>
+                                                    </span>
+                                                </div>
+                                                <div class="flex-1 min-w-0 pt-1.5 flex justify-between space-x-4">
+                                                    <div>
+                                                        <p class="text-xs text-slate-600 dark:text-slate-300">Highlight Reel 'Onboarding' created</p>
+                                                    </div>
+                                                    <div class="text-right text-[10px] whitespace-nowrap text-slate-400">5h ago</div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="relative pb-6">
+                                            <div class="relative flex space-x-3">
+                                                <div>
+                                                    <span class="h-8 w-8 rounded-full bg-purple-500 flex items-center justify-center ring-8 ring-white dark:ring-slate-800 text-white">
+                                                        <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+                                                    </span>
+                                                </div>
+                                                <div class="flex-1 min-w-0 pt-1.5 flex justify-between space-x-4">
+                                                    <div>
+                                                        <p class="text-xs text-slate-600 dark:text-slate-300">Figma prototype link updated</p>
+                                                    </div>
+                                                    <div class="text-right text-[10px] whitespace-nowrap text-slate-400">1d ago</div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Industry Benchmarks -->
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                                <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Industry Benchmarks</h3>
+                                <div class="space-y-3">
+                                    <div>
+                                        <div class="flex justify-between text-xs font-semibold mb-1">
+                                            <span>Your Product (UserTestPro)</span>
+                                            <span class="text-primary dark:text-secondary">86 Score</span>
+                                        </div>
+                                        <div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full">
+                                            <div class="bg-gradient-to-r from-primary to-secondary h-1.5 rounded-full" style="width: 86%"></div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="flex justify-between text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">
+                                            <span>SaaS Industry Average</span>
+                                            <span>72 Score</span>
+                                        </div>
+                                        <div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full">
+                                            <div class="bg-slate-400 h-1.5 rounded-full" style="width: 72%"></div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="flex justify-between text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">
+                                            <span>FinTech Competitors</span>
+                                            <span>78 Score</span>
+                                        </div>
+                                        <div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full">
+                                            <div class="bg-slate-400 h-1.5 rounded-full" style="width: 78%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <!-- Metrics Grid -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 flex items-center justify-center">
-                            <i data-lucide="activity" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Active Tests</p>
-                            <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">4</h3>
-                        </div>
-                    </div>
-                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 flex items-center justify-center">
-                            <i data-lucide="check-circle" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Completed Sessions</p>
-                            <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">28</h3>
-                        </div>
-                    </div>
-                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400 flex items-center justify-center">
-                            <i data-lucide="users" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Participants</p>
-                            <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">42</h3>
-                        </div>
-                    </div>
-                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400 flex items-center justify-center">
-                            <i data-lucide="star" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Avg UX Score</p>
-                            <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">86/100</h3>
-                        </div>
-                    </div>
-                </div>
+                <!-- SECTION 2: UPLOAD PROTOTYPE -->
+                <div id="section-upload" class="dashboard-section space-y-6 hidden">
+                    <div class="grid lg:grid-cols-3 gap-6">
+                        <!-- Left Panel: Uploader Form -->
+                        <div class="lg:col-span-2 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
+                            <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">Link New Prototype</h3>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Figma Prototype URL</label>
+                                <div class="flex gap-2">
+                                    <input type="text" id="figma-url-input" placeholder="https://www.figma.com/proto/..." class="flex-1 px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:border-primary text-sm">
+                                    <button onclick="addMockPrototype()" class="bg-primary hover:bg-indigo-700 text-white font-medium px-6 py-3 rounded-xl text-sm transition-all shadow-md">Connect</button>
+                                </div>
+                                <p class="text-xs text-slate-400 mt-2">Connect Figma, Adobe XD or Framer frames for target task analysis.</p>
+                            </div>
 
-                <!-- Main Content Layout -->
-                <div class="grid lg:grid-cols-3 gap-6">
-                    
-                    <!-- Left Column: Charts & Video -->
-                    <div class="lg:col-span-2 space-y-6">
-                        
-                        <!-- Chart -->
-                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
-                            <div class="flex justify-between items-center mb-6">
-                                <h3 class="font-sora font-bold text-slate-900 dark:text-white">Task Success Rate (Latest Sprint)</h3>
-                                <select class="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm rounded-lg px-3 py-1 outline-none">
-                                    <option>Checkout Flow</option>
-                                    <option>Onboarding</option>
-                                </select>
+                            <!-- Testing Frames Selectors -->
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-3">Device Viewport Frame</label>
+                                <div class="grid grid-cols-3 gap-4">
+                                    <button class="flex flex-col items-center justify-center p-4 bg-primary/10 border border-primary text-primary rounded-xl transition-all">
+                                        <i data-lucide="smartphone" class="w-8 h-8 mb-2"></i>
+                                        <span class="text-xs font-semibold">Mobile</span>
+                                    </button>
+                                    <button class="flex flex-col items-center justify-center p-4 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 rounded-xl transition-all">
+                                        <i data-lucide="tablet" class="w-8 h-8 mb-2"></i>
+                                        <span class="text-xs font-semibold">Tablet</span>
+                                    </button>
+                                    <button class="flex flex-col items-center justify-center p-4 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 rounded-xl transition-all">
+                                        <i data-lucide="monitor" class="w-8 h-8 mb-2"></i>
+                                        <span class="text-xs font-semibold">Desktop</span>
+                                    </button>
+                                </div>
                             </div>
-                            <div class="h-64 w-full">
-                                <canvas id="successChart"></canvas>
-                            </div>
-                        </div>
 
-                        <!-- Recent Recordings -->
-                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
-                            <div class="flex justify-between items-center mb-6">
-                                <h3 class="font-sora font-bold text-slate-900 dark:text-white">Recent Recordings</h3>
-                                <a href="#" class="text-primary text-sm font-medium hover:underline">View All</a>
-                            </div>
                             <div class="grid sm:grid-cols-2 gap-4">
-                                <div class="relative rounded-xl overflow-hidden group cursor-pointer border border-slate-200 dark:border-slate-700">
-                                    <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=400&q=80" alt="Video" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-500">
-                                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
-                                        <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur flex items-center justify-center group-hover:bg-primary transition-colors">
-                                            <i data-lucide="play" class="w-5 h-5 text-white ml-1"></i>
-                                        </div>
-                                    </div>
-                                    <div class="absolute bottom-2 left-2 right-2 flex justify-between items-end">
-                                        <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">P1 - Sarah M.</span>
-                                        <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">45:20</span>
-                                    </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Target Participants Count</label>
+                                    <input type="number" value="10" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none text-sm">
                                 </div>
-                                <div class="relative rounded-xl overflow-hidden group cursor-pointer border border-slate-200 dark:border-slate-700">
-                                    <img src="https://images.unsplash.com/photo-1573167243872-43c6433b9d40?w=400&q=80" alt="Video" class="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-500">
-                                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
-                                        <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur flex items-center justify-center group-hover:bg-primary transition-colors">
-                                            <i data-lucide="play" class="w-5 h-5 text-white ml-1"></i>
-                                        </div>
-                                    </div>
-                                    <div class="absolute bottom-2 left-2 right-2 flex justify-between items-end">
-                                        <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">P2 - David K.</span>
-                                        <span class="bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">52:10</span>
-                                    </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Participant Incentives</label>
+                                    <select class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none text-sm">
+                                        <option>$50 Amazon Gift Card</option>
+                                        <option>$100 UserTesting credit</option>
+                                        <option>Custom incentive (defined by researcher)</option>
+                                    </select>
                                 </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Right Column: Sidebar content -->
-                    <div class="space-y-6">
-                        
-                        <!-- Upload Prototype Quick Action -->
-                        <div class="bg-slate-900 text-white p-6 rounded-2xl shadow-lg relative overflow-hidden">
-                            <div class="absolute top-0 right-0 w-32 h-32 bg-secondary/20 rounded-full blur-2xl"></div>
-                            <h3 class="font-sora font-bold mb-2 relative z-10">Upload Prototype</h3>
-                            <p class="text-slate-400 text-sm mb-4 relative z-10">Ready for a new sprint? Link your Figma file.</p>
-                            <div class="flex gap-2 relative z-10">
-                                <input type="text" placeholder="Paste Figma URL..." class="flex-1 px-3 py-2 rounded-lg bg-slate-800 border border-slate-700 text-sm focus:outline-none focus:border-secondary">
-                                <button class="bg-secondary hover:bg-cyan-600 text-slate-900 font-medium px-3 py-2 rounded-lg text-sm transition-colors">Add</button>
                             </div>
                         </div>
 
-                        <!-- Upcoming Sessions -->
-                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
-                            <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Upcoming Sessions</h3>
-                            <div class="space-y-4">
-                                <div class="flex items-start gap-4">
-                                    <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-100 dark:border-indigo-800 flex flex-col items-center justify-center flex-shrink-0">
-                                        <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400">OCT</span>
-                                        <span class="text-sm font-bold text-indigo-600 dark:text-indigo-400 leading-none">14</span>
+                        <!-- Right Panel: Currently Active Prototypes list -->
+                        <div class="space-y-6">
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                                <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Connected Prototypes</h3>
+                                <div id="prototype-list" class="space-y-4">
+                                    <div class="p-4 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl">
+                                        <div class="flex justify-between items-start mb-2">
+                                            <h4 class="font-semibold text-sm">FinTech Dashboard v2.4</h4>
+                                            <span class="px-2 py-0.5 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 text-[10px] rounded font-bold">Active</span>
+                                        </div>
+                                        <p class="text-xs text-slate-500 mb-3">Linked 2 days ago • Figma Frame</p>
+                                        <div class="flex justify-between text-xs text-slate-600 dark:text-slate-400">
+                                            <span>Progress: 8/10 Tested</span>
+                                            <span class="font-semibold text-primary">80%</span>
+                                        </div>
                                     </div>
-                                    <div>
-                                        <h4 class="text-sm font-semibold text-slate-900 dark:text-white">B2B Admin Persona</h4>
-                                        <p class="text-xs text-slate-500 mb-1">10:00 AM - 11:00 AM PST</p>
-                                        <span class="inline-block px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px] font-medium">Zoom Link</span>
-                                    </div>
-                                </div>
-                                <div class="flex items-start gap-4">
-                                    <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-100 dark:border-indigo-800 flex flex-col items-center justify-center flex-shrink-0">
-                                        <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400">OCT</span>
-                                        <span class="text-sm font-bold text-indigo-600 dark:text-indigo-400 leading-none">14</span>
-                                    </div>
-                                    <div>
-                                        <h4 class="text-sm font-semibold text-slate-900 dark:text-white">Manager Persona</h4>
-                                        <p class="text-xs text-slate-500 mb-1">1:00 PM - 2:00 PM PST</p>
-                                        <span class="inline-block px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px] font-medium">Zoom Link</span>
+                                    <div class="p-4 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl">
+                                        <div class="flex justify-between items-start mb-2">
+                                            <h4 class="font-semibold text-sm">Checkout Flow Redesign</h4>
+                                            <span class="px-2 py-0.5 bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400 text-[10px] rounded font-bold">Finished</span>
+                                        </div>
+                                        <p class="text-xs text-slate-500 mb-3">Linked 1 week ago • Figma Frame</p>
+                                        <div class="flex justify-between text-xs text-slate-600 dark:text-slate-400">
+                                            <span>Progress: 20/20 Tested</span>
+                                            <span class="font-semibold text-slate-500">100%</span>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                            <button class="w-full mt-4 py-2 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">View Calendar</button>
-                        </div>
-                        
-                        <!-- Key Insights Brief -->
-                        <div class="bg-orange-50 dark:bg-orange-900/10 p-6 rounded-2xl border border-orange-100 dark:border-orange-900/30 shadow-sm">
-                            <h3 class="font-sora font-bold text-orange-800 dark:text-orange-400 mb-2 flex items-center gap-2">
-                                <i data-lucide="alert-circle" class="w-5 h-5"></i>
-                                Usability Alert
-                            </h3>
-                            <p class="text-sm text-orange-700 dark:text-orange-300 mb-3">4 out of 5 users failed to locate the "Export Report" button within 30 seconds.</p>
-                            <a href="#" class="text-xs font-semibold text-orange-600 dark:text-orange-400 hover:underline">View Heatmap &rarr;</a>
                         </div>
                     </div>
                 </div>
+
+                <!-- SECTION 3: TESTING SESSIONS -->
+                <div id="section-sessions" class="dashboard-section space-y-6 hidden">
+                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">Moderated Zoom Testing Calendar</h3>
+                            <div class="flex gap-2">
+                                <button class="px-3 py-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 text-xs rounded-lg font-medium transition-colors">Today</button>
+                                <button class="px-3 py-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 text-xs rounded-lg font-medium transition-colors">This Week</button>
+                            </div>
+                        </div>
+
+                        <!-- Session lists -->
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b border-slate-200 dark:border-slate-700 text-xs font-semibold uppercase text-slate-400">
+                                        <th class="py-3 px-4">Participant Name</th>
+                                        <th class="py-3 px-4">Matched Role</th>
+                                        <th class="py-3 px-4">Focus Task</th>
+                                        <th class="py-3 px-4">Time & Date (PST)</th>
+                                        <th class="py-3 px-4">Zoom Meeting</th>
+                                        <th class="py-3 px-4">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-sm divide-y divide-slate-150 dark:divide-slate-700">
+                                    <tr>
+                                        <td class="py-4 px-4 font-semibold text-slate-900 dark:text-white">Sarah Miller</td>
+                                        <td class="py-4 px-4 text-slate-500">IT Manager (500+ Emp)</td>
+                                        <td class="py-4 px-4">Checkout permissions</td>
+                                        <td class="py-4 px-4">Oct 14, 10:00 AM</td>
+                                        <td class="py-4 px-4"><a href="#" class="text-primary font-bold hover:underline">Join Zoom</a></td>
+                                        <td class="py-4 px-4"><span class="px-2 py-0.5 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 text-xs rounded">In Progress</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-4 px-4 font-semibold text-slate-900 dark:text-white">David K.</td>
+                                        <td class="py-4 px-4 text-slate-500">Data Analyst (SaaS)</td>
+                                        <td class="py-4 px-4">Analytics download flow</td>
+                                        <td class="py-4 px-4">Oct 14, 1:00 PM</td>
+                                        <td class="py-4 px-4"><span class="text-slate-400">Not open yet</span></td>
+                                        <td class="py-4 px-4"><span class="px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 text-xs rounded">Scheduled</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-4 px-4 font-semibold text-slate-900 dark:text-white">Marcus Chen</td>
+                                        <td class="py-4 px-4 text-slate-500">Product Designer (FinTech)</td>
+                                        <td class="py-4 px-4">Custom dashboard widgets</td>
+                                        <td class="py-4 px-4">Oct 15, 9:00 AM</td>
+                                        <td class="py-4 px-4"><span class="text-slate-400">Not open yet</span></td>
+                                        <td class="py-4 px-4"><span class="px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 text-xs rounded">Scheduled</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-4 px-4 font-semibold text-slate-900 dark:text-white">Elena R.</td>
+                                        <td class="py-4 px-4 text-slate-500">VP Product (FinTech)</td>
+                                        <td class="py-4 px-4">Billing detail flows</td>
+                                        <td class="py-4 px-4">Oct 15, 2:30 PM</td>
+                                        <td class="py-4 px-4"><span class="text-slate-400">Not open yet</span></td>
+                                        <td class="py-4 px-4"><span class="px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 text-xs rounded">Scheduled</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 4: RECORDINGS -->
+                <div id="section-recordings" class="dashboard-section space-y-6 hidden">
+                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
+                        <!-- Search and filter -->
+                        <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+                            <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">Session Recordings Vault</h3>
+                            <div class="flex gap-2 w-full sm:w-auto">
+                                <input type="text" placeholder="Search sessions..." class="px-4 py-2 border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 rounded-lg text-sm focus:outline-none w-full sm:w-64">
+                            </div>
+                        </div>
+
+                        <!-- Recordings Grid -->
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <!-- Card 1 -->
+                            <div onclick="openRecordingModal('Sarah M.', 'Enterprise Admin', '45:20', 'https://images.unsplash.com/photo-1573164713988-8665fc963095?w=600&q=80')" class="bg-slate-50 dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 group cursor-pointer flex flex-col h-full hover:shadow-md transition-shadow">
+                                <div class="relative h-40">
+                                    <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=600&q=80" alt="Session" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <div class="absolute inset-0 bg-black/45 flex items-center justify-center">
+                                        <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+                                            <i data-lucide="play" class="w-5 h-5 text-white ml-1"></i>
+                                        </div>
+                                    </div>
+                                    <span class="absolute bottom-2 right-2 bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">45:20</span>
+                                </div>
+                                <div class="p-4 flex-1">
+                                    <h4 class="font-sora font-bold mb-1">Onboarding Flow Test - Sarah M.</h4>
+                                    <p class="text-xs text-slate-500 mb-2">Sarah M. • Enterprise Admin • Oct 12, 2026</p>
+                                    <div class="flex gap-1">
+                                        <span class="px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px]">Onboarding</span>
+                                        <span class="px-2 py-0.5 bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400 rounded text-[10px]">Friction Points</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div onclick="openRecordingModal('David K.', 'B2B Persona', '52:10', 'https://images.unsplash.com/photo-1573167243872-43c6433b9d40?w=600&q=80')" class="bg-slate-50 dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 group cursor-pointer flex flex-col h-full hover:shadow-md transition-shadow">
+                                <div class="relative h-40">
+                                    <img src="https://images.unsplash.com/photo-1573167243872-43c6433b9d40?w=600&q=80" alt="Session" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <div class="absolute inset-0 bg-black/45 flex items-center justify-center">
+                                        <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+                                            <i data-lucide="play" class="w-5 h-5 text-white ml-1"></i>
+                                        </div>
+                                    </div>
+                                    <span class="absolute bottom-2 right-2 bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">52:10</span>
+                                </div>
+                                <div class="p-4 flex-1">
+                                    <h4 class="font-sora font-bold mb-1">Checkout Friction Analysis</h4>
+                                    <p class="text-xs text-slate-500 mb-2">David K. • SaaS Power User • Oct 10, 2026</p>
+                                    <div class="flex gap-1">
+                                        <span class="px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px]">Checkout</span>
+                                        <span class="px-2 py-0.5 bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400 rounded text-[10px]">Major Dropoff</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div onclick="openRecordingModal('Elena R.', 'FinTech Exec', '38:15', 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80')" class="bg-slate-50 dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 group cursor-pointer flex flex-col h-full hover:shadow-md transition-shadow">
+                                <div class="relative h-40">
+                                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80" alt="Session" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <div class="absolute inset-0 bg-black/45 flex items-center justify-center">
+                                        <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+                                            <i data-lucide="play" class="w-5 h-5 text-white ml-1"></i>
+                                        </div>
+                                    </div>
+                                    <span class="absolute bottom-2 right-2 bg-black/60 text-white text-xs px-2 py-1 rounded backdrop-blur">38:15</span>
+                                </div>
+                                <div class="p-4 flex-1">
+                                    <h4 class="font-sora font-bold mb-1">Billing Details Navigation</h4>
+                                    <p class="text-xs text-slate-500 mb-2">Elena R. • Finance Persona • Oct 08, 2026</p>
+                                    <div class="flex gap-1">
+                                        <span class="px-2 py-0.5 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px]">Billing Dashboard</span>
+                                        <span class="px-2 py-0.5 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 rounded text-[10px]">Validated UX</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 5: HIGHLIGHT REELS -->
+                <div id="section-reels" class="dashboard-section space-y-6 hidden">
+                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">UX Highlight Compilation Reels</h3>
+                            <button class="bg-primary hover:bg-indigo-700 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-all shadow-md">Create New Compilation</button>
+                        </div>
+
+                        <!-- Reels Grid -->
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-slate-50 dark:bg-slate-900 p-4 border border-slate-200 dark:border-slate-700 rounded-xl space-y-4">
+                                <div class="relative rounded-xl overflow-hidden aspect-video flex items-center justify-center group cursor-pointer bg-slate-800 border border-slate-700">
+                                    <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600&q=80" alt="Compilation Thumbnail" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-500">
+                                    <div class="relative w-14 h-14 rounded-full bg-white/20 backdrop-blur flex items-center justify-center group-hover:bg-primary transition-colors border border-white/30">
+                                        <i data-lucide="play" class="w-6 h-6 text-white ml-1"></i>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h4 class="font-sora font-bold">Checkout Flow Drop-off Montage</h4>
+                                        <p class="text-xs text-slate-500">5 clips compilation • 2:14 duration • 34 shares</p>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button class="p-2 border border-slate-200 dark:border-slate-700 rounded hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="share-2" class="w-4 h-4 text-slate-600 dark:text-slate-350"></i></button>
+                                        <button class="p-2 border border-slate-200 dark:border-slate-700 rounded hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="download" class="w-4 h-4 text-slate-600 dark:text-slate-350"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-slate-50 dark:bg-slate-900 p-4 border border-slate-200 dark:border-slate-700 rounded-xl space-y-4">
+                                <div class="relative rounded-xl overflow-hidden aspect-video flex items-center justify-center group cursor-pointer bg-slate-800 border border-slate-700">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Compilation Thumbnail" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-500">
+                                    <div class="relative w-14 h-14 rounded-full bg-white/20 backdrop-blur flex items-center justify-center group-hover:bg-primary transition-colors border border-white/30">
+                                        <i data-lucide="play" class="w-6 h-6 text-white ml-1"></i>
+                                    </div>
+                                </div>
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h4 class="font-sora font-bold">Onboarding Navigation Confusion</h4>
+                                        <p class="text-xs text-slate-500">8 clips compilation • 3:45 duration • 12 shares</p>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button class="p-2 border border-slate-200 dark:border-slate-700 rounded hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="share-2" class="w-4 h-4 text-slate-600 dark:text-slate-350"></i></button>
+                                        <button class="p-2 border border-slate-200 dark:border-slate-700 rounded hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="download" class="w-4 h-4 text-slate-600 dark:text-slate-350"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 6: USABILITY INSIGHTS -->
+                <div id="section-insights" class="dashboard-section space-y-6 hidden">
+                    <div class="grid lg:grid-cols-3 gap-6">
+                        <!-- Chart block -->
+                        <div class="lg:col-span-2 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col">
+                            <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-6">System Usability Scale (SUS) Score Trend</h3>
+                            <div class="h-64 w-full flex-1">
+                                <canvas id="insightsTrendChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Pain point summary -->
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                            <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Core Task Difficulties</h3>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center text-xs font-semibold text-slate-600 dark:text-slate-300">
+                                    <span>Task Name</span>
+                                    <span>SEQ (out of 7)</span>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-3">
+                                    <div class="flex justify-between items-center text-sm font-medium mb-1">
+                                        <span>Create Account Form</span>
+                                        <span class="text-green-500 font-bold">6.2 / 7</span>
+                                    </div>
+                                    <p class="text-xs text-slate-400">Easy onboarding, minor field validation delays</p>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-3">
+                                    <div class="flex justify-between items-center text-sm font-medium mb-1">
+                                        <span>CSV Transaction Import</span>
+                                        <span class="text-red-500 font-bold">4.8 / 7</span>
+                                    </div>
+                                    <p class="text-xs text-slate-400">Friction point: file headers rejected without warning</p>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-3">
+                                    <div class="flex justify-between items-center text-sm font-medium mb-1">
+                                        <span>Filter Transactions</span>
+                                        <span class="text-green-500 font-bold">5.9 / 7</span>
+                                    </div>
+                                    <p class="text-xs text-slate-400">Good visual controls, users like the reset trigger</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Friction Severity List -->
+                        <div class="lg:col-span-3 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                            <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Identified Friction Points by Severity</h3>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left border-collapse">
+                                    <thead>
+                                        <tr class="border-b border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-400 uppercase">
+                                            <th class="py-2.5 px-3">Severity</th>
+                                            <th class="py-2.5 px-3">Friction Issue Details</th>
+                                            <th class="py-2.5 px-3">User Impact</th>
+                                            <th class="py-2.5 px-3">Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-sm divide-y divide-slate-200 dark:divide-slate-700">
+                                        <tr>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-red-150 text-red-700 dark:bg-red-900/30 dark:text-red-400 text-xs rounded font-bold">Critical</span></td>
+                                            <td class="py-3 px-3 font-semibold">"Save Dashboard" button is hidden on 1366px screen height</td>
+                                            <td class="py-3 px-3 text-slate-500">72% of laptops fail to save workspace customizations</td>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-red-100 text-red-600 rounded text-xs font-medium">Open</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-orange-150 text-orange-700 dark:bg-orange-900/30 dark:text-orange-400 text-xs rounded font-bold">Major</span></td>
+                                            <td class="py-3 px-3 font-semibold">CSV uploader rejects semicolon delimiter files silently</td>
+                                            <td class="py-3 px-3 text-slate-500">45% of European users face upload errors</td>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-orange-100 text-orange-600 rounded text-xs font-medium">In Dev</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-slate-150 text-slate-600 dark:bg-slate-700 dark:text-slate-350 text-xs rounded font-bold">Minor</span></td>
+                                            <td class="py-3 px-3 font-semibold">Notification bell red badge doesn't clear immediately on click</td>
+                                            <td class="py-3 px-3 text-slate-500">20% of power users click notification icon twice</td>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-green-100 text-green-700 rounded text-xs font-medium">Resolved</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 7: PERSONA RECRUITMENT -->
+                <div id="section-persona" class="dashboard-section space-y-6 hidden">
+                    <div class="grid lg:grid-cols-3 gap-6">
+                        <!-- Recruitment Funnel -->
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between">
+                            <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-6">Recruitment Funnel Progress</h3>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center text-xs font-semibold">
+                                    <span>Funnel Step</span>
+                                    <span>Count</span>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-3">
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>1. Applied Participants</span>
+                                        <span class="font-semibold text-slate-900 dark:text-white">154</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full"><div class="bg-slate-500 h-1.5 rounded-full" style="width: 100%"></div></div>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-3">
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>2. Screened & Qualified</span>
+                                        <span class="font-semibold text-slate-900 dark:text-white">58</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full"><div class="bg-slate-500 h-1.5 rounded-full" style="width: 37%"></div></div>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-3">
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>3. Scheduled for Zoom</span>
+                                        <span class="font-semibold text-slate-900 dark:text-white">12</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full"><div class="bg-slate-500 h-1.5 rounded-full" style="width: 8%"></div></div>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-3">
+                                    <div class="flex justify-between text-sm mb-1">
+                                        <span>4. Fully Tested & Validated</span>
+                                        <span class="font-semibold text-green-500">8</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full"><div class="bg-green-500 h-1.5 rounded-full" style="width: 5%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Demographics Pie Chart -->
+                        <div class="lg:col-span-2 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col">
+                            <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-6">Matched Persona Industry Demographics</h3>
+                            <div class="h-64 w-full flex-grow flex items-center justify-center">
+                                <canvas id="demographicsChart" style="max-height: 250px; max-width: 250px;"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 8: REPORTS -->
+                <div id="section-reports" class="dashboard-section space-y-6 hidden">
+                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">UX Research Presentation Reports</h3>
+                            <button class="bg-primary hover:bg-indigo-700 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-all shadow-md">Compile Custom PDF</button>
+                        </div>
+
+                        <!-- Report Card List -->
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <div class="p-5 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-900 flex flex-col justify-between h-48 hover:shadow-sm transition-all">
+                                <div>
+                                    <div class="flex justify-between items-start mb-2">
+                                        <i class="w-8 h-8 text-red-500" data-lucide="file-text"></i>
+                                        <span class="px-2 py-0.5 bg-green-100 text-green-700 text-[9px] rounded font-bold">Ready</span>
+                                    </div>
+                                    <h4 class="font-sora font-bold text-sm">Q3 FinTech Redesign Study</h4>
+                                    <p class="text-xs text-slate-400 mt-1">14 pages study • Published 3 days ago • Compiled by Alex</p>
+                                </div>
+                                <div class="flex justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
+                                    <button class="text-xs text-slate-500 font-medium hover:text-slate-900 dark:hover:text-white">Share Link</button>
+                                    <button class="text-xs text-primary font-bold hover:underline">Download PDF</button>
+                                </div>
+                            </div>
+
+                            <div class="p-5 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-900 flex flex-col justify-between h-48 hover:shadow-sm transition-all">
+                                <div>
+                                    <div class="flex justify-between items-start mb-2">
+                                        <i class="w-8 h-8 text-red-500" data-lucide="file-text"></i>
+                                        <span class="px-2 py-0.5 bg-green-100 text-green-700 text-[9px] rounded font-bold">Ready</span>
+                                    </div>
+                                    <h4 class="font-sora font-bold text-sm">Onboarding Task Force findings</h4>
+                                    <p class="text-xs text-slate-400 mt-1">8 pages study • Published 2 weeks ago • Compiled by Maria</p>
+                                </div>
+                                <div class="flex justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
+                                    <button class="text-xs text-slate-500 font-medium hover:text-slate-900 dark:hover:text-white">Share Link</button>
+                                    <button class="text-xs text-primary font-bold hover:underline">Download PDF</button>
+                                </div>
+                            </div>
+
+                            <div class="p-5 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-900 flex flex-col justify-between h-48 hover:shadow-sm transition-all">
+                                <div>
+                                    <div class="flex justify-between items-start mb-2">
+                                        <i class="w-8 h-8 text-red-500" data-lucide="file-text"></i>
+                                        <span class="px-2 py-0.5 bg-green-100 text-green-700 text-[9px] rounded font-bold">Ready</span>
+                                    </div>
+                                    <h4 class="font-sora font-bold text-sm">Competitor UX Benchmarking</h4>
+                                    <p class="text-xs text-slate-400 mt-1">22 pages study • Published 1 month ago • Compiled by Alex</p>
+                                </div>
+                                <div class="flex justify-between pt-4 border-t border-slate-200 dark:border-slate-800">
+                                    <button class="text-xs text-slate-500 font-medium hover:text-slate-900 dark:hover:text-white">Share Link</button>
+                                    <button class="text-xs text-primary font-bold hover:underline">Download PDF</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 9: BILLING -->
+                <div id="section-billing" class="dashboard-section space-y-6 hidden">
+                    <div class="grid lg:grid-cols-3 gap-6">
+                        <!-- Active subscription info -->
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-2">Active Subscription</h3>
+                                <p class="text-xs text-slate-500">Enterprise Starter Plan • Renews Nov 1, 2026</p>
+                                <div class="text-4xl font-sora font-bold text-slate-900 dark:text-white my-6">$499 <span class="text-sm font-normal text-slate-450 dark:text-slate-400">/ month</span></div>
+                            </div>
+                            <div class="space-y-4 pt-4 border-t border-slate-200 dark:border-slate-700">
+                                <button class="w-full py-2.5 bg-primary hover:bg-indigo-750 text-white font-medium rounded-xl text-sm transition-all shadow-md">Upgrade Plan</button>
+                                <button class="w-full py-2.5 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-medium rounded-xl text-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-705">Cancel Subscription</button>
+                            </div>
+                        </div>
+
+                        <!-- Usage limits gauges -->
+                        <div class="lg:col-span-2 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
+                            <h3 class="font-sora font-bold text-slate-900 dark:text-white">Month Usage Counters</h3>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <div class="flex justify-between text-sm font-semibold mb-2">
+                                        <span>User Testing Sessions</span>
+                                        <span>28 / 50 sessions used</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-2 rounded-full"><div class="bg-primary h-2 rounded-full" style="width: 56%"></div></div>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-4">
+                                    <div class="flex justify-between text-sm font-semibold mb-2">
+                                        <span>Active Research Projects</span>
+                                        <span>3 / 5 projects linked</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-2 rounded-full"><div class="bg-primary h-2 rounded-full" style="width: 60%"></div></div>
+                                </div>
+                                <div class="border-t border-slate-200 dark:border-slate-700 pt-4">
+                                    <div class="flex justify-between text-sm font-semibold mb-2">
+                                        <span>Collaborators Seat Limit</span>
+                                        <span>6 / 10 seats filled</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 dark:bg-slate-700 h-2 rounded-full"><div class="bg-primary h-2 rounded-full" style="width: 60%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Billing history invoices -->
+                        <div class="lg:col-span-3 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                            <h3 class="font-sora font-bold text-slate-900 dark:text-white mb-4">Historical Billing Invoices</h3>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left border-collapse">
+                                    <thead>
+                                        <tr class="border-b border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-400 uppercase">
+                                            <th class="py-2.5 px-3">Invoice ID</th>
+                                            <th class="py-2.5 px-3">Billing Period</th>
+                                            <th class="py-2.5 px-3">Amount Billed</th>
+                                            <th class="py-2.5 px-3">Status</th>
+                                            <th class="py-2.5 px-3">Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-sm divide-y divide-slate-200 dark:divide-slate-700">
+                                        <tr>
+                                            <td class="py-3 px-3 font-semibold text-slate-900 dark:text-white">INV-2026-004</td>
+                                            <td class="py-3 px-3 text-slate-500">Oct 1, 2026 - Oct 31, 2026</td>
+                                            <td class="py-3 px-3 font-semibold">$499.00</td>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-green-100 text-green-700 text-xs rounded">Paid</span></td>
+                                            <td class="py-3 px-3"><a href="#" class="text-primary font-semibold hover:underline">Download PDF</a></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3 px-3 font-semibold text-slate-900 dark:text-white">INV-2026-003</td>
+                                            <td class="py-3 px-3 text-slate-500">Sep 1, 2026 - Sep 30, 2026</td>
+                                            <td class="py-3 px-3 font-semibold">$499.00</td>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-green-100 text-green-700 text-xs rounded">Paid</span></td>
+                                            <td class="py-3 px-3"><a href="#" class="text-primary font-semibold hover:underline">Download PDF</a></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3 px-3 font-semibold text-slate-900 dark:text-white">INV-2026-002</td>
+                                            <td class="py-3 px-3 text-slate-500">Aug 1, 2026 - Aug 31, 2026</td>
+                                            <td class="py-3 px-3 font-semibold">$499.00</td>
+                                            <td class="py-3 px-3"><span class="px-2 py-0.5 bg-green-100 text-green-700 text-xs rounded">Paid</span></td>
+                                            <td class="py-3 px-3"><a href="#" class="text-primary font-semibold hover:underline">Download PDF</a></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 10: SETTINGS -->
+                <div id="section-settings" class="dashboard-section space-y-6 hidden">
+                    <div class="grid lg:grid-cols-3 gap-6">
+                        <!-- Profile Form -->
+                        <div class="lg:col-span-2 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
+                            <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">Researcher Profile Details</h3>
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">First Name</label>
+                                    <input type="text" value="Alex" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Last Name</label>
+                                    <input type="text" value="Rodriguez" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none text-sm">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Work Email Address</label>
+                                    <input type="email" value="alex@company.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none text-sm">
+                                </div>
+                            </div>
+                            <button class="bg-primary hover:bg-indigo-700 text-white font-medium px-6 py-3 rounded-xl text-sm transition-all shadow-md">Save Profile Updates</button>
+                        </div>
+
+                        <!-- Team and notification toggles -->
+                        <div class="space-y-6">
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                                <h3 class="font-sora font-bold text-slate-900 dark:text-white">Collaborator Settings</h3>
+                                <p class="text-xs text-slate-400">Manage who has access to view highlights and download reports.</p>
+                                <div class="flex gap-2">
+                                    <input type="text" placeholder="colleague@company.com" class="flex-1 px-3 py-2 border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 rounded-lg text-sm focus:outline-none">
+                                    <button class="bg-primary text-white text-xs font-semibold px-3 rounded-lg transition-colors">Invite</button>
+                                </div>
+                            </div>
+
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
+                                <h3 class="font-sora font-bold text-slate-900 dark:text-white">Alert Preferences</h3>
+                                <div class="space-y-3">
+                                    <label class="flex items-center gap-3 text-sm cursor-pointer">
+                                        <input type="checkbox" checked class="w-4 h-4 text-primary accent-primary rounded cursor-pointer">
+                                        <span>Email when participant completes test</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 text-sm cursor-pointer">
+                                        <input type="checkbox" checked class="w-4 h-4 text-primary accent-primary rounded cursor-pointer">
+                                        <span>Weekly usability summary reports</span>
+                                    </label>
+                                    <label class="flex items-center gap-3 text-sm cursor-pointer">
+                                        <input type="checkbox" class="w-4 h-4 text-primary accent-primary rounded cursor-pointer">
+                                        <span>Critical usability score drops alert</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </main>
     </div>
 
+    <!-- Recording detail transcript modal -->
+    <div id="recording-modal" class="fixed inset-0 z-[100] flex items-center justify-end bg-slate-900/50 backdrop-blur-sm hidden transition-opacity duration-300">
+        <div class="bg-white dark:bg-slate-900 w-full max-w-2xl h-full shadow-2xl flex flex-col p-6 overflow-y-auto space-y-6 relative border-l border-slate-200 dark:border-slate-850">
+            <button onclick="closeRecordingModal()" class="absolute top-6 right-6 p-2 text-slate-400 hover:text-slate-900 dark:hover:text-white rounded-full bg-slate-50 dark:bg-slate-800">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+
+            <div>
+                <h3 id="modal-participant-name" class="text-xl font-sora font-bold text-slate-900 dark:text-white">Participant Name</h3>
+                <p id="modal-participant-role" class="text-sm text-slate-500">Matched Role Description</p>
+            </div>
+
+            <div class="relative rounded-xl overflow-hidden aspect-video bg-slate-950 flex items-center justify-center">
+                <img id="modal-video-thumbnail" src="" alt="Video Thumbnail" class="absolute inset-0 w-full h-full object-cover opacity-80">
+                <div class="relative w-16 h-16 rounded-full bg-primary flex items-center justify-center cursor-pointer shadow-lg">
+                    <i data-lucide="play" class="w-8 h-8 text-white ml-1"></i>
+                </div>
+                <span id="modal-video-duration" class="absolute bottom-3 right-3 bg-black/70 text-xs px-2 py-1 rounded text-white font-medium">00:00</span>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="font-sora font-bold text-slate-900 dark:text-white">Interactive transcript highlight notes</h4>
+                <div class="space-y-3 text-sm border-t border-slate-100 dark:border-slate-800 pt-3">
+                    <div class="flex gap-4">
+                        <span class="text-primary font-mono text-xs flex-shrink-0">02:14</span>
+                        <p class="text-slate-650 dark:text-slate-300">"I'm clicking the 'Submit' button but it doesn't show any active loading indicator. I don't know if the system registered my payment click or if I should click again." <strong class="text-red-500 font-bold">(Checkout Friction)</strong></p>
+                    </div>
+                    <div class="flex gap-4 border-t border-slate-100 dark:border-slate-800 pt-3">
+                        <span class="text-primary font-mono text-xs flex-shrink-0">08:42</span>
+                        <p class="text-slate-650 dark:text-slate-300">"The sidebar links are nice, but I want to expand my workspace view. Ah, clicking this little arrow hides it. Perfect!"</p>
+                    </div>
+                    <div class="flex gap-4 border-t border-slate-100 dark:border-slate-800 pt-3">
+                        <span class="text-primary font-mono text-xs flex-shrink-0">15:30</span>
+                        <p class="text-slate-650 dark:text-slate-300">"Wait, I can't find where to download my billing history invoice PDF. I expected it under settings, not down here." <strong class="text-orange-500 font-bold">(Navigation Warning)</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
     <script src="assets/js/main.js"></script>
     <script>
-        // Initialize Chart.js
+        // Tab system navigation switching
+        function switchTab(targetId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.dashboard-section');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+            });
+            
+            // Show target section
+            const targetSection = document.getElementById(targetId);
+            if (targetSection) {
+                targetSection.classList.remove('hidden');
+            }
+
+            // Update sidebar link styling
+            const links = document.querySelectorAll('.sidebar-link');
+            links.forEach(link => {
+                if (link.getAttribute('data-target') === targetId) {
+                    link.className = "sidebar-link flex items-center gap-3 px-3 py-2.5 bg-primary/10 text-primary dark:text-secondary rounded-lg font-medium transition-colors";
+                } else {
+                    link.className = "sidebar-link flex items-center gap-3 px-3 py-2.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white rounded-lg font-medium transition-colors";
+                }
+            });
+
+            // Update Dashboard Title in header
+            const titleMap = {
+                'section-overview': 'Dashboard Overview',
+                'section-upload': 'Upload Prototype',
+                'section-sessions': 'Testing Sessions',
+                'section-recordings': 'Recordings Vault',
+                'section-reels': 'Highlight Reels',
+                'section-insights': 'Usability Insights',
+                'section-persona': 'Persona Recruitment',
+                'section-reports': 'Executive Reports',
+                'section-billing': 'Billing & Plan Limits',
+                'section-settings': 'Account Settings'
+            };
+            const dashboardTitle = document.getElementById('dashboard-title');
+            if (dashboardTitle && titleMap[targetId]) {
+                dashboardTitle.innerText = titleMap[targetId];
+            }
+
+            // Close mobile sidebar if open
+            const sidebar = document.getElementById('dashboard-sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            if (sidebar && !sidebar.classList.contains('-translate-x-full')) {
+                sidebar.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+            }
+
+            // Initialize charts corresponding to active tab
+            initTabCharts(targetId);
+        }
+
+        // Add Figma Prototype Mock Connection
+        function addMockPrototype() {
+            const input = document.getElementById('figma-url-input');
+            const url = input.value.trim();
+            if (!url) return;
+            
+            const list = document.getElementById('prototype-list');
+            const newItem = document.createElement('div');
+            newItem.className = "p-4 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl";
+            newItem.innerHTML = `
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="font-semibold text-sm">Figma Connect Project</h4>
+                    <span class="px-2 py-0.5 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 text-[10px] rounded font-bold">Active</span>
+                </div>
+                <p class="text-xs text-slate-500 mb-3">Linked just now • Figma Frame</p>
+                <div class="flex justify-between text-xs text-slate-600 dark:text-slate-400">
+                    <span>Progress: 0/10 Tested</span>
+                    <span class="font-semibold text-primary">0%</span>
+                </div>
+            `;
+            list.insertBefore(newItem, list.firstChild);
+            input.value = "";
+            alert("Prototype connected successfully!");
+        }
+
+        // Open details recording sidebar modal
+        function openRecordingModal(name, role, duration, imgUrl) {
+            document.getElementById('modal-participant-name').innerText = name;
+            document.getElementById('modal-participant-role').innerText = role + " • Zoom Recording";
+            document.getElementById('modal-video-duration').innerText = duration;
+            document.getElementById('modal-video-thumbnail').src = imgUrl;
+            
+            const modal = document.getElementById('recording-modal');
+            modal.classList.remove('hidden');
+        }
+
+        function closeRecordingModal() {
+            const modal = document.getElementById('recording-modal');
+            modal.classList.add('hidden');
+        }
+
+        // Map containing initialized charts
+        const initializedCharts = {};
+
+        function initTabCharts(tabId) {
+            const isDark = document.documentElement.classList.contains('dark');
+            const textColor = isDark ? '#94a3b8' : '#64748b';
+            const gridColor = isDark ? '#334155' : '#e2e8f0';
+
+            if (tabId === 'section-overview' && !initializedCharts['overviewChart']) {
+                const ctx = document.getElementById('successChart');
+                if (ctx) {
+                    initializedCharts['overviewChart'] = new Chart(ctx, {
+                        type: 'bar',
+                        data: {
+                            labels: ['Task 1', 'Task 2', 'Task 3', 'Task 4', 'Task 5'],
+                            datasets: [{
+                                label: 'Success Rate (%)',
+                                data: [95, 80, 45, 90, 85],
+                                backgroundColor: [
+                                    '#4F46E5',
+                                    '#4F46E5',
+                                    '#ef4444', // Friction Task 3
+                                    '#4F46E5',
+                                    '#4F46E5'
+                                ],
+                                borderRadius: 6
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            scales: {
+                                y: {
+                                    beginAtZero: true,
+                                    max: 100,
+                                    grid: { color: gridColor },
+                                    ticks: { color: textColor }
+                                },
+                                x: {
+                                    grid: { display: false },
+                                    ticks: { color: textColor }
+                                }
+                            },
+                            plugins: {
+                                legend: { display: false }
+                            }
+                        }
+                    });
+                }
+            }
+
+            if (tabId === 'section-insights' && !initializedCharts['insightsChart']) {
+                const ctx = document.getElementById('insightsTrendChart');
+                if (ctx) {
+                    initializedCharts['insightsChart'] = new Chart(ctx, {
+                        type: 'line',
+                        data: {
+                            labels: ['Sprint 10', 'Sprint 11', 'Sprint 12', 'Sprint 13', 'Sprint 14', 'Sprint 15'],
+                            datasets: [{
+                                label: 'SUS Score',
+                                data: [68, 70, 74, 71, 79, 86],
+                                borderColor: '#06b6d4',
+                                backgroundColor: 'rgba(6, 182, 212, 0.1)',
+                                fill: true,
+                                tension: 0.3,
+                                borderWidth: 3
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            scales: {
+                                y: {
+                                    beginAtZero: false,
+                                    min: 50,
+                                    max: 100,
+                                    grid: { color: gridColor },
+                                    ticks: { color: textColor }
+                                },
+                                x: {
+                                    grid: { color: gridColor },
+                                    ticks: { color: textColor }
+                                }
+                            }
+                        }
+                    });
+                }
+            }
+
+            if (tabId === 'section-persona' && !initializedCharts['personaChart']) {
+                const ctx = document.getElementById('demographicsChart');
+                if (ctx) {
+                    initializedCharts['personaChart'] = new Chart(ctx, {
+                        type: 'doughnut',
+                        data: {
+                            labels: ['IT Managers', 'Tech Leads', 'Product Designers', 'Others'],
+                            datasets: [{
+                                data: [40, 30, 20, 10],
+                                backgroundColor: ['#4F46E5', '#06b6d4', '#6366f1', '#cbd5e1'],
+                                borderWidth: 1
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: {
+                                    position: 'bottom',
+                                    labels: { color: textColor }
+                                }
+                            }
+                        }
+                    });
+                }
+            }
+        }
+
         document.addEventListener('DOMContentLoaded', function() {
             // Sidebar Toggle Logic
             const sidebar = document.getElementById('dashboard-sidebar');
@@ -292,55 +1220,24 @@
                 overlay.classList.toggle('hidden');
             }
 
-            toggle.addEventListener('click', toggleSidebar);
-            overlay.addEventListener('click', toggleSidebar);
+            if(toggle && overlay) {
+                toggle.addEventListener('click', toggleSidebar);
+                overlay.addEventListener('click', toggleSidebar);
+            }
 
-            // Chart Logic
-            const ctx = document.getElementById('successChart');
-            if(ctx) {
-                // Check theme
-                const isDark = document.documentElement.classList.contains('dark');
-                const textColor = isDark ? '#94a3b8' : '#64748b';
-                const gridColor = isDark ? '#334155' : '#e2e8f0';
-
-                new Chart(ctx, {
-                    type: 'bar',
-                    data: {
-                        labels: ['Task 1', 'Task 2', 'Task 3', 'Task 4', 'Task 5'],
-                        datasets: [{
-                            label: 'Success Rate (%)',
-                            data: [95, 80, 45, 90, 85],
-                            backgroundColor: [
-                                '#4F46E5',
-                                '#4F46E5',
-                                '#ef4444', // Highlight the friction point
-                                '#4F46E5',
-                                '#4F46E5'
-                            ],
-                            borderRadius: 6
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        maintainAspectRatio: false,
-                        scales: {
-                            y: {
-                                beginAtZero: true,
-                                max: 100,
-                                grid: { color: gridColor },
-                                ticks: { color: textColor }
-                            },
-                            x: {
-                                grid: { display: false },
-                                ticks: { color: textColor }
-                            }
-                        },
-                        plugins: {
-                            legend: { display: false }
-                        }
+            // Click listener for all sidebar links
+            const sidebarLinks = document.querySelectorAll('.sidebar-link');
+            sidebarLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    const target = this.getAttribute('data-target');
+                    if (target) {
+                        switchTab(target);
                     }
                 });
-            }
+            });
+
+            // Start by displaying Overview and initializing its chart
+            switchTab('section-overview');
         });
     </script>
 </body>

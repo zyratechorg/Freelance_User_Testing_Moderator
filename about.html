@@ -43,16 +43,58 @@
         <!-- 2. Moderator Profile -->
         <section class="py-24 bg-slate-50 dark:bg-[#080d1a]">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid md:grid-cols-2 gap-16 items-center">
-                    <div class="reveal relative">
+                <div class="grid md:grid-cols-2 gap-16 md:gap-20 lg:gap-24 items-center">
+                    <div class="reveal relative max-w-md mx-auto md:mx-0">
                         <div class="absolute inset-0 bg-gradient-to-br from-primary to-secondary rounded-2xl transform rotate-3 scale-105 opacity-20 dark:opacity-40"></div>
-                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" alt="Lead Moderator" class="rounded-2xl relative z-10 shadow-xl w-full">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" alt="Lead Moderator" class="rounded-2xl relative z-10 shadow-xl w-full max-h-[460px] object-cover">
                     </div>
-                    <div class="reveal text-center md:text-left">
+                    <div class="reveal text-center md:text-start">
                         <h2 class="text-3xl font-sora font-bold mb-4 text-slate-900 dark:text-white">Meet the Lead Moderator</h2>
                         <h3 class="text-xl text-primary dark:text-secondary font-medium mb-6">Dr. Sarah Jenkins • PhD in Human-Computer Interaction</h3>
-                        <p class="text-slate-600 dark:text-slate-400 mb-6">With over 12 years of experience conducting mixed-methods research for Fortune 500 tech companies, Sarah brings academic rigor combined with agile product sense to every testing session.</p>
+                        
+                        <p class="text-slate-600 dark:text-slate-400 mb-4">With over 12 years of experience conducting mixed-methods research for Fortune 500 tech companies, Sarah brings academic rigor combined with agile product sense to every testing session.</p>
                         <p class="text-slate-600 dark:text-slate-400 mb-8">Her approach focuses on deep empathy, creating a comfortable environment where participants provide authentic, unfiltered feedback.</p>
+                        
+                        <!-- Added credentials grid for better layout balance -->
+                        <div class="grid sm:grid-cols-2 gap-4 mb-8 text-slate-600 dark:text-slate-350 text-start">
+                            <div class="flex gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                                    <i data-lucide="award" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Academic Rigor</h4>
+                                    <p class="text-[11px] text-slate-500">PhD research on cognitive bias and interface usability.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+                                    <i data-lucide="globe" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Enterprise Ready</h4>
+                                    <p class="text-[11px] text-slate-500">Led 2,500+ moderated user sessions for global teams.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-500 flex items-center justify-center shrink-0">
+                                    <i data-lucide="heart" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Empathy Driven</h4>
+                                    <p class="text-[11px] text-slate-500">Specializes in non-leading, cognitive walkthrough methods.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-yellow-500/10 text-yellow-500 flex items-center justify-center shrink-0">
+                                    <i data-lucide="zap" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Agile Synthesis</h4>
+                                    <p class="text-[11px] text-slate-500">Fast translation of raw sessions into actionable strategy.</p>
+                                </div>
+                            </div>
+                        </div>
+
                         <a href="contact.html" class="inline-flex items-center justify-center md:justify-start gap-2 font-medium text-slate-900 dark:text-white hover:text-primary dark:hover:text-secondary transition-colors">
                             Connect on LinkedIn <i data-lucide="external-link" class="w-4 h-4"></i>
                         </a>
