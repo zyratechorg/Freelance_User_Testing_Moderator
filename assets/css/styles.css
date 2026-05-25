@@ -126,3 +126,25 @@ img {
   -webkit-overflow-scrolling: touch;
 }
 
+/* Dashboard mobile constraints */
+canvas {
+  max-width: 100% !important;
+}
+
+/* Prevent any fixed-width content from causing horizontal scroll */
+.dashboard-section {
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* Reduce card padding on very small screens */
+@media (max-width: 400px) {
+  .dashboard-section .p-6 {
+    padding: 1rem;
+  }
+  .dashboard-section .p-4 {
+    padding: 0.75rem;
+  }
+}
+
+
