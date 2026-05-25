@@ -121,13 +121,15 @@
                     </div>
                 </div>
 
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-0">
-                    <div class="flex items-center gap-2">
+                <div style="display:flex; flex-direction:row; align-items:center; justify-content:space-between; gap:8px;">
+                    <div style="display:flex; align-items:center; gap:8px; min-width:0;">
                         <input type="checkbox" id="remember"
-                            class="w-4 h-4 rounded border-slate-300 text-primary accent-primary cursor-pointer">
+                            class="w-4 h-4 rounded border-slate-300 text-primary accent-primary cursor-pointer"
+                            style="flex-shrink:0;">
                         <label for="remember" class="text-sm text-slate-600 dark:text-slate-400 cursor-pointer">Remember me for 30 days</label>
                     </div>
-                    <a href="#" class="text-xs text-primary dark:text-secondary hover:underline font-medium rtl:text-start sm:rtl:text-end">Forgot password?</a>
+                    <a href="#" class="text-xs text-primary dark:text-secondary hover:underline font-medium"
+                        style="white-space:nowrap; flex-shrink:0;">Forgot password?</a>
                 </div>
 
                 <button type="button"
