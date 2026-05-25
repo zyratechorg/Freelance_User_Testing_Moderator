@@ -79,7 +79,7 @@
     </aside>
 
     <!-- Main Content Area -->
-    <div class="flex-1 flex flex-col h-full overflow-hidden bg-slate-50 dark:bg-[#0b1120]">
+    <div class="flex-1 flex flex-col h-full overflow-hidden min-w-0 bg-slate-50 dark:bg-[#0b1120]">
         
         <!-- Top Navbar -->
         <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 h-16 flex items-center justify-between px-4 sm:px-6 z-10">
@@ -108,59 +108,59 @@
         </header>
 
         <!-- Dashboard Content -->
-        <main class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8">
-            <div class="max-w-7xl mx-auto">
+        <main class="flex-1 overflow-y-auto overflow-x-hidden p-4 sm:p-6 lg:p-8">
+            <div class="max-w-7xl mx-auto min-w-0 w-full">
                 
                 <!-- SECTION 1: OVERVIEW -->
                 <div id="section-overview" class="dashboard-section space-y-6">
                     <!-- Welcome Banner -->
-                    <div class="bg-gradient-to-r from-primary to-indigo-600 rounded-2xl p-6 text-white shadow-lg flex justify-between items-center relative overflow-hidden">
+                    <div class="bg-gradient-to-r from-primary to-indigo-600 rounded-2xl p-4 sm:p-6 text-white shadow-lg flex justify-between items-center relative overflow-hidden">
                         <div class="absolute right-0 top-0 w-64 h-64 bg-white/10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
-                        <div class="relative z-10">
-                            <h2 class="text-2xl font-sora font-bold mb-1">Welcome back, Alex</h2>
-                            <p class="text-indigo-100">You have 2 testing sessions scheduled for today.</p>
+                        <div class="relative z-10 min-w-0 flex-1 pr-2">
+                            <h2 class="text-lg sm:text-2xl font-sora font-bold mb-1 truncate">Welcome back, Alex</h2>
+                            <p class="text-indigo-100 text-sm sm:text-base">You have 2 testing sessions scheduled for today.</p>
                         </div>
-                        <button onclick="switchTab('section-upload')" class="hidden sm:flex items-center gap-2 bg-white text-primary px-4 py-2 rounded-lg font-medium hover:bg-slate-50 transition-colors shadow-sm relative z-10">
+                        <button onclick="switchTab('section-upload')" class="hidden sm:flex items-center gap-2 bg-white text-primary px-4 py-2 rounded-lg font-medium hover:bg-slate-50 transition-colors shadow-sm relative z-10 flex-shrink-0">
                             <i data-lucide="plus" class="w-4 h-4"></i> New Project
                         </button>
                     </div>
 
                     <!-- Metrics Grid -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 flex items-center justify-center">
-                                <i data-lucide="activity" class="w-6 h-6"></i>
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+                        <div class="bg-white dark:bg-slate-800 p-4 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-3 sm:gap-4 min-w-0">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="activity" class="w-5 h-5 sm:w-6 sm:h-6"></i>
                             </div>
-                            <div>
-                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Active Tests</p>
-                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">4</h3>
-                            </div>
-                        </div>
-                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 flex items-center justify-center">
-                                <i data-lucide="check-circle" class="w-6 h-6"></i>
-                            </div>
-                            <div>
-                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Completed Sessions</p>
-                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">28</h3>
+                            <div class="min-w-0">
+                                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium truncate">Active Tests</p>
+                                <h3 class="text-xl sm:text-2xl font-sora font-bold text-slate-900 dark:text-white">4</h3>
                             </div>
                         </div>
-                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400 flex items-center justify-center">
-                                <i data-lucide="users" class="w-6 h-6"></i>
+                        <div class="bg-white dark:bg-slate-800 p-4 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-3 sm:gap-4 min-w-0">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="check-circle" class="w-5 h-5 sm:w-6 sm:h-6"></i>
                             </div>
-                            <div>
-                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Participants</p>
-                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">42</h3>
+                            <div class="min-w-0">
+                                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium truncate">Completed</p>
+                                <h3 class="text-xl sm:text-2xl font-sora font-bold text-slate-900 dark:text-white">28</h3>
                             </div>
                         </div>
-                        <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400 flex items-center justify-center">
-                                <i data-lucide="star" class="w-6 h-6"></i>
+                        <div class="bg-white dark:bg-slate-800 p-4 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-3 sm:gap-4 min-w-0">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="users" class="w-5 h-5 sm:w-6 sm:h-6"></i>
                             </div>
-                            <div>
-                                <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Avg UX Score</p>
-                                <h3 class="text-2xl font-sora font-bold text-slate-900 dark:text-white">86/100</h3>
+                            <div class="min-w-0">
+                                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium truncate">Participants</p>
+                                <h3 class="text-xl sm:text-2xl font-sora font-bold text-slate-900 dark:text-white">42</h3>
+                            </div>
+                        </div>
+                        <div class="bg-white dark:bg-slate-800 p-4 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-3 sm:gap-4 min-w-0">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="star" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium truncate">Avg UX Score</p>
+                                <h3 class="text-xl sm:text-2xl font-sora font-bold text-slate-900 dark:text-white">86/100</h3>
                             </div>
                         </div>
                     </div>
@@ -170,15 +170,15 @@
                         <!-- Chart success chart -->
                         <div class="lg:col-span-2 space-y-6">
                             <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
-                                <div class="flex justify-between items-center mb-6">
+                                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0 mb-6">
                                     <h3 class="font-sora font-bold text-slate-900 dark:text-white">Task Success Rate (Latest Sprint)</h3>
                                     <select class="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm rounded-lg px-3 py-1 outline-none">
                                         <option>Checkout Flow</option>
                                         <option>Onboarding</option>
                                     </select>
                                 </div>
-                                <div class="h-64 w-full">
-                                    <canvas id="successChart"></canvas>
+                                <div class="h-56 sm:h-64 w-full overflow-hidden">
+                                    <canvas id="successChart" style="max-width:100%"></canvas>
                                 </div>
                             </div>
 
@@ -428,7 +428,7 @@
                 <!-- SECTION 3: TESTING SESSIONS -->
                 <div id="section-sessions" class="dashboard-section space-y-6 hidden">
                     <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
-                        <div class="flex justify-between items-center mb-6">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0 mb-6">
                             <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">Moderated Zoom Testing Calendar</h3>
                             <div class="flex gap-2">
                                 <button class="px-3 py-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 text-xs rounded-lg font-medium transition-colors">Today</button>
@@ -568,7 +568,7 @@
                 <!-- SECTION 5: HIGHLIGHT REELS -->
                 <div id="section-reels" class="dashboard-section space-y-6 hidden">
                     <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
-                        <div class="flex justify-between items-center mb-6">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0 mb-6">
                             <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">UX Highlight Compilation Reels</h3>
                             <button class="bg-primary hover:bg-indigo-700 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-all shadow-md">Create New Compilation</button>
                         </div>
@@ -752,7 +752,7 @@
                 <!-- SECTION 8: REPORTS -->
                 <div id="section-reports" class="dashboard-section space-y-6 hidden">
                     <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
-                        <div class="flex justify-between items-center mb-6">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0 mb-6">
                             <h3 class="text-lg font-sora font-bold text-slate-900 dark:text-white">UX Research Presentation Reports</h3>
                             <button class="bg-primary hover:bg-indigo-700 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-all shadow-md">Compile Custom PDF</button>
                         </div>
@@ -1128,11 +1128,11 @@
                                     beginAtZero: true,
                                     max: 100,
                                     grid: { color: gridColor },
-                                    ticks: { color: textColor }
+                                    ticks: { color: textColor, font: { size: 10 } }
                                 },
                                 x: {
                                     grid: { display: false },
-                                    ticks: { color: textColor }
+                                    ticks: { color: textColor, font: { size: 10 }, maxRotation: 0 }
                                 }
                             },
                             plugins: {
