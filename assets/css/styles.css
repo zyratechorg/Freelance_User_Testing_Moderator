@@ -103,7 +103,7 @@ html.dark .bg-grid-slate-800 {
 
 /* Responsive Fixes */
 @media (max-width: 640px) {
-  h1 { font-size: clamp(2rem, 8vw, 3rem) !important; line-height: 1.2 !important; }
+  h1:not(#dashboard-title) { font-size: clamp(2rem, 8vw, 3rem) !important; line-height: 1.2 !important; }
   h2 { font-size: clamp(1.5rem, 6vw, 2.25rem) !important; }
   .max-w-7xl, .max-w-6xl, .max-w-5xl { padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
 }
